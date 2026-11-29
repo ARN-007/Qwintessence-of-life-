@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Rose",
+  "description": "Minimalist life, personal development, business, and leadership coaching platform with global coach matching, digital products, online courses, editorial journal, upcoming events, communities, and seamless session booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
